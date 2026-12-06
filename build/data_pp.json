@@ -2279,6 +2279,134 @@
       ]
     }
   ],
+  "poi" : [
+    {
+      "biome" : "Dazzle Beach",
+      "characters" : [
+        "Ursula"
+      ],
+      "description" : "The Cursed Cave or Mysterious Cave is a Location where Ursula is first encountered.",
+      "icon" : "star",
+      "name" : "Cursed Cave"
+    },
+    {
+      "biome" : "The Plaza",
+      "characters" : [
+        "The Forgotten"
+      ],
+      "description" : "The Dark Castle is a Location accessed through a portal during the The Dark Castle. Is a darker version of the Dream Castle, with night thorns obstructing the stairs, shattered pillars, and other rubble strewn about.",
+      "icon" : "star",
+      "name" : "Dark Castle"
+    },
+    {
+      "biome" : "Forest of Valor",
+      "characters" : [
+
+      ],
+      "description" : "The Dark Grove is a location where Donald Duck is encountered during the Story Quest Lost in the Dark Grove. It can be accessed through a portal found in the southwest corner of the Forest of Valor, where Kristoff will be standing outside.\r\n\r\nTo reach the Dark Grove, the Player must select Enter on the dark portal in the Forest of Valor after unlocking the biome. After the quest Lost in the Dark Grove is complete the portal will close and the Dark Grove can no longer be accessed.",
+      "icon" : "star",
+      "name" : "Dark Grove"
+    },
+    {
+      "biome" : "Dazzle Beach",
+      "characters" : [
+        "Ariel"
+      ],
+      "description" : "The Deserted Island is a Location where Ariel is first encountered during her Friendship Quest The Lonely Island. It will already be placed when beginning a new game and its entrance is found in the southeast quadrant of Dazzle Beach, on the island near the Skull Rock.\r\nTo reach the island, the Player must Embark on the raft repaired during the quest The Mysterious Wreck.",
+      "icon" : "star",
+      "name" : "Deserted Island"
+    },
+    {
+      "biome" : "Forgotten Lands",
+      "characters" : [
+
+      ],
+      "description" : "The Dreamscape is a Location accessed through a portal inside a treehouse disguised as a large rock in the Forgotten Lands during the quest Miracles Take Time.",
+      "icon" : "star",
+      "name" : "Dreamscape"
+    },
+    {
+      "biome" : "Sunlit Plateau",
+      "characters" : [
+
+      ],
+      "description" : "The Elephant Graveyard is a Location. It is a specific region of the Sunlit Plateau decorated with bones and foggy lighting effects. The Giant Skull is originally found in this location.",
+      "icon" : "star",
+      "name" : "Elephant Graveyard"
+    },
+    {
+      "biome" : "Vitalys Mine",
+      "characters" : [
+
+      ],
+      "description" : "The Herbalist Room is a Location. It cannot be entered until it is unlocked during the Simba Level 7 Friendship quest \"Seed of Memories\".",
+      "icon" : "star",
+      "name" : "Herbalist Room"
+    },
+    {
+      "biome" : "Kristoff's Stall",
+      "characters" : [
+
+      ],
+      "description" : "Kristoff's Stall is a stall operated by Kristoff.\r\nIt sells a variety of foraged resources and refined materials. The stock cycles daily. Only limited quantities of each resource may be purchased per day.",
+      "icon" : "star",
+      "name" : "Kristoff's Stall"
+    },
+    {
+      "biome" : "Dazzle Beach",
+      "characters" : [
+
+      ],
+      "description" : "The Mystical Cave is a Location. It is a dark, mysterious cave that has 4 levels descending into the earth, with a pool of water and broken pillars at the lowest level.",
+      "icon" : "star",
+      "name" : "Mystical Cave"
+    },
+    {
+      "biome" : "Forgotten Lands",
+      "characters" : [
+
+      ],
+      "description" : "The Ruins are a Location. It is a specific region of the Forgotten Lands. The Pedestals used in the Ursula Level 10 Friendship quest \"A Deal with Ursula\" are found in this location.",
+      "icon" : "star",
+      "name" : "Ruins"
+    },
+    {
+      "biome" : "Frosted Heights",
+      "characters" : [
+        "Olaf"
+      ],
+      "description" : "The Secret Chamber is a Location where Olaf is first encountered.",
+      "icon" : "star",
+      "name" : "Secret Chamber"
+    },
+    {
+      "biome" : "Dream Castle",
+      "characters" : [
+
+      ],
+      "description" : "The Secret Room is a Location. It will already be placed when beginning a new game and its entrance is found inside the Dream Castle, to the right after you enter, through some potted topiaries. Its entrance will not be revealed and cannot be entered until it is unlocked during the Mickey Mouse Level 10 Friendship quest \"The Secret Door\".",
+      "icon" : "star",
+      "name" : "Secret Room"
+    },
+    {
+      "biome" : "Dream Castle",
+      "characters" : [
+
+      ],
+      "description" : "The Stardust Port is a Location found on the third floor of the Dream Castle. Its entrance will not be unlocked until the paid Expansion Pass quest The Port of Many Worlds.",
+      "icon" : "star",
+      "name" : "Stardust Port"
+    },
+    {
+      "biome" : "Sunlit Plateau",
+      "characters" : [
+
+      ],
+      "description" : "The Vitalys Mine is a series of underground tunnels rich with Mining Nodes found in the Sunlit Plateau.",
+      "icon" : "star",
+      "name" : "Vitalys Mine"
+    }
+  ],
   "quests" : [
     {
       "icon" : "star",
@@ -8329,8 +8457,7 @@
             "Return to Maleficent and decide what to do next.",
             "Talk to the Lorekeeper.",
             "Welcome Maleficent to the Vale.",
-            "Talk to Maleficent.",
-            ""
+            "Talk to Maleficent."
           ],
           "rewards" : [
             "Unlock Maleficent"
@@ -18238,7 +18365,7 @@
       "validy" : "9999-01-01"
     }
   ],
-  "release" : "2026-12-06T13:50:35Z",
+  "release" : "2026-12-06T19:23:27Z",
   "resources" : [
     {
       "activity" : [
@@ -37992,5 +38119,654 @@
       "yield" : 2
     }
   ],
-  "version" : "20261206.1350"
+  "universes" : [
+    {
+      "characters" : [
+
+      ],
+      "description" : "A Bug's Life is a Universe in Disney Dreamlight Valley based on the animated film A Bug's Life (1998).",
+      "icon" : "star",
+      "name" : "A Bug's Life",
+      "price" : 0
+    },
+    {
+      "characters" : [
+        "Aladdin",
+        "Jasmine",
+        "Jafar"
+      ],
+      "description" : "Aladdin is a universe in Disney Dreamlight Valley based on the Disney animated film Aladdin (1992), which is based on the 1001 Nights fairytales.",
+      "icon" : "star",
+      "name" : "Aladdin",
+      "price" : 0
+    },
+    {
+      "characters" : [
+        "Alice",
+        "Cheshire Cat"
+      ],
+      "description" : "Alice in Wonderland is a universe in Disney Dreamlight Valley based on the Disney animated film Alice in Wonderland (1951), which is based on the novel Alice's Adventures in Wonderland by Lewis Carroll.",
+      "icon" : "star",
+      "name" : "Alice in Wonderland",
+      "price" : 0
+    },
+    {
+      "characters" : [
+
+      ],
+      "description" : "Ancient Civilization is a universe in Disney Dreamlight Valley which is applied to a number of pieces of crafted furniture.",
+      "icon" : "star",
+      "name" : "Ancient Civilization",
+      "price" : 0
+    },
+    {
+      "characters" : [
+
+      ],
+      "description" : "Atlantis is a universe in Disney Dreamlight Valley based on the Disney animated film Atlantis: The Lost Empire (2001).",
+      "icon" : "star",
+      "name" : "Atlantis",
+      "price" : 0
+    },
+    {
+      "characters" : [
+
+      ],
+      "description" : "Bambi is a universe in Disney Dreamlight Valley based on the Disney animated film Bambi (1942).",
+      "icon" : "star",
+      "name" : "Bambi",
+      "price" : 0
+    },
+    {
+      "characters" : [
+
+      ],
+      "description" : "Beauty and the Beast -- 2017 is a universe in Disney Dreamlight Valley based on the Disney live-action film Beauty and the Beast (2017).",
+      "icon" : "star",
+      "name" : "Beauty and the Beast -- 2017",
+      "price" : 0
+    },
+    {
+      "characters" : [
+        "Belle",
+        "Gaston",
+        "The Beast",
+        "Cogsworth",
+        "Lumiere"
+      ],
+      "description" : "Beauty and the Beast is a universe in Disney Dreamlight Valley based on the Disney animated film Beauty and the Beast (1991).",
+      "icon" : "star",
+      "name" : "Beauty and the Beast",
+      "price" : 0
+    },
+    {
+      "characters" : [
+
+      ],
+      "description" : "Big Hero 6 is a universe in Disney Dreamlight Valley based on the Disney animated film Big Hero 6 (2014) and its franchise.",
+      "icon" : "star",
+      "name" : "Big Hero 6",
+      "price" : 0
+    },
+    {
+      "characters" : [
+        "Merida"
+      ],
+      "description" : "Brave is a universe in Disney Dreamlight Valley based on the Pixar animated film Brave (2012).\r\nThe film features Princess Merida, who is determined to make her own path in life, and defies a custom that brings chaos to her kingdom. Granted one wish, Merida must rely on her bravery and her archery skills to undo a beastly curse.",
+      "icon" : "star",
+      "name" : "Brave",
+      "price" : 0
+    },
+    {
+      "characters" : [
+
+      ],
+      "description" : "Cars is a universe in Disney Dreamlight Valley based on the Pixar animated film Cars (2006) and its sequels Cars 2 (2011) and Cars 3 (2017).",
+      "icon" : "star",
+      "name" : "Cars",
+      "price" : 0
+    },
+    {
+      "characters" : [
+        "The Fairy Godmother",
+        "Cinderella"
+      ],
+      "description" : "Cinderella is a universe in Disney Dreamlight Valley based on the Disney animated film Cinderella (1950), which is based on the fairy tale by Charles Perrault.",
+      "icon" : "star",
+      "name" : "Cinderella",
+      "price" : 0
+    },
+    {
+      "characters" : [
+
+      ],
+      "description" : "Coco is a universe in Disney Dreamlight Valley based on the Pixar animated film Coco (2017).",
+      "icon" : "star",
+      "name" : "Coco",
+      "price" : 0
+    },
+    {
+      "characters" : [
+
+      ],
+      "description" : "Dinosaur is a universe in Disney Dreamlight Valley based on the Disney animated film Dinosaur (2000).",
+      "icon" : "star",
+      "name" : "Dinosaur",
+      "price" : 0
+    },
+    {
+      "characters" : [
+
+      ],
+      "description" : "Disney Fairies is a universe in Disney Dreamlight Valley based around the character Tinker Bell of the Disney animated film Peter Pan (1953).",
+      "icon" : "star",
+      "name" : "Disney Fairies",
+      "price" : 0
+    },
+    {
+      "characters" : [
+
+      ],
+      "description" : "Disney is a universe in Disney Dreamlight Valley based on the the real life Disney Parks or otherwise generally related to Disney.",
+      "icon" : "star",
+      "name" : "Disney",
+      "price" : 0
+    },
+    {
+      "characters" : [
+        "The Forgotten",
+        "The Lorekeeper"
+      ],
+      "description" : "Dreamlight Valley is the universe in Disney Dreamlight Valley which is based on the world where the game takes place.",
+      "icon" : "star",
+      "name" : "Dreamlight Valley",
+      "price" : 0
+    },
+    {
+      "characters" : [
+
+      ],
+      "description" : "Elemental is a universe in Disney Dreamlight Valley based on the Pixar animated film Elemental (2023).",
+      "icon" : "star",
+      "name" : "Elemental",
+      "price" : 0
+    },
+    {
+      "characters" : [
+        "Mirabel"
+      ],
+      "description" : "Encanto is a universe in Disney Dreamlight Valley based on the Disney animated film Encanto (2021).",
+      "icon" : "star",
+      "name" : "Encanto",
+      "price" : 0
+    },
+    {
+      "characters" : [
+
+      ],
+      "description" : "Enchanted is a Universe in Disney Dreamlight Valley based on the live-action film Enchanted (2007) and its sequel Disenchanted (2022).",
+      "icon" : "star",
+      "name" : "Enchanted",
+      "price" : 0
+    },
+    {
+      "characters" : [
+
+      ],
+      "description" : "Fantasia is a universe in Disney Dreamlight Valley based on the Disney animated film Fantasia (1940).",
+      "icon" : "star",
+      "name" : "Fantasia",
+      "price" : 0
+    },
+    {
+      "characters" : [
+
+      ],
+      "description" : "Finding Nemo is a universe in Disney Dreamlight Valley based on the Pixar animated film Finding Nemo (2003) and its sequel Finding Dory (2016).",
+      "icon" : "star",
+      "name" : "Finding Nemo",
+      "price" : 0
+    },
+    {
+      "characters" : [
+        "Elsa",
+        "Anna",
+        "Olaf",
+        "Kristoff"
+      ],
+      "description" : "Frozen is a universe in Disney Dreamlight Valley based on the Disney animated film Frozen (2013) and the sequel films Frozen II (2019) and the upcoming Frozen III (2027). It is loosely based on Hans Christian Anderson's fairytale The Snow Queen.",
+      "icon" : "star",
+      "name" : "Frozen",
+      "price" : 0
+    },
+    {
+      "characters" : [
+        "Hades",
+        "Hercules",
+        "Phil"
+      ],
+      "description" : "Hercules is a universe in Disney Dreamlight Valley based on the Disney animated film Hercules (1997).",
+      "icon" : "star",
+      "name" : "Hercules",
+      "price" : 0
+    },
+    {
+      "characters" : [
+
+      ],
+      "description" : "Hocus Pocus is a universe in Disney Dreamlight Valley based on the Disney live action film Hocus Pocus (1993) and its sequel Hocus Pocus 2 (2022).",
+      "icon" : "star",
+      "name" : "Hocus Pocus",
+      "price" : 0
+    },
+    {
+      "characters" : [
+        "Joy",
+        "Sadness"
+      ],
+      "description" : "Inside Out is a universe in Disney Dreamlight Valley based on the Pixar franchise Inside Out, which includes the original 2015 film of the same name and its 2024 sequel, Inside Out 2.",
+      "icon" : "star",
+      "name" : "Inside Out",
+      "price" : 0
+    },
+    {
+      "characters" : [
+        "Lady",
+        "Tramp"
+      ],
+      "description" : "Lady and the Tramp is a universe in Disney Dreamlight Valley based on the Disney animated film Lady and the Tramp (1955).",
+      "icon" : "star",
+      "name" : "Lady and the Tramp",
+      "price" : 0
+    },
+    {
+      "characters" : [
+
+      ],
+      "description" : "Lightyear is a universe in Disney Dreamlight Valley based on the Pixar animated film Lightyear (2022).",
+      "icon" : "star",
+      "name" : "Lightyear",
+      "price" : 0
+    },
+    {
+      "characters" : [
+        "Stitch"
+      ],
+      "description" : "Lilo & Stitch is a universe in Disney Dreamlight Valley based on the Disney animated film Lilo & Stitch (2002).",
+      "icon" : "star",
+      "name" : "Lilo & Stitch",
+      "price" : 0
+    },
+    {
+      "characters" : [
+        "Maleficent"
+      ],
+      "description" : "Maleficent is a universe in Disney Dreamlight Valley based on the Disney live action film Maleficent (2014).\r\nThe film is a retelling of the Disney animated film Sleeping Beauty (1959), but tells the story from the perspective of the evil fairy Maleficent.",
+      "icon" : "star",
+      "name" : "Maleficent",
+      "price" : 0
+    },
+    {
+      "characters" : [
+        "Daisy",
+        "Donald Duck",
+        "Goofy",
+        "Mickey Mouse",
+        "Minnie Mouse",
+        "Scrooge McDuck"
+      ],
+      "description" : "Mickey & Friends is a universe in Disney Dreamlight Valley based on Disney's classic characters from Mickey Mouse animated shorts and comics.",
+      "icon" : "star",
+      "name" : "Mickey & Friends",
+      "price" : 0
+    },
+    {
+      "characters" : [
+        "Maui",
+        "Moana"
+      ],
+      "description" : "Moana is a universe in Disney Dreamlight Valley based on the Disney animated film Moana (2016).\r\nThe film is set in ancient Polynesia, where a terrible curse incurred by the demigod Maui reaches Moana's island and she answers the ocean's call to seek out the demigod to set things right.",
+      "icon" : "star",
+      "name" : "Moana",
+      "price" : 0
+    },
+    {
+      "characters" : [
+        "Mike Wazowski",
+        "Sully",
+        "Sulley"
+      ],
+      "description" : "Monsters, Inc. is a Universe in Disney Dreamlight Valley based on the Pixar animated film Monsters, Inc. (2001) and the prequel film Monsters University (2013).\r\nIn the original film, to power their city monsters have to harnesses the screams of human children for energy. Children are believed to be toxic to the monsters, but after a child gets through to their world monsters Mike and Sulley realize things may not be what they think.",
+      "icon" : "star",
+      "name" : "Monsters, Inc.",
+      "price" : 0
+    },
+    {
+      "characters" : [
+        "Mulan",
+        "Mushu"
+      ],
+      "description" : "Mulan is a universe in Disney Dreamlight Valley based on the Disney animated film Mulan (1998).\r\nThe film tells the story of Fa Mulan, who impersonates a man to take her father's place in a mandatory military enlistment to counter a Hun invasion during an unspecified Imperial dynasty of China.",
+      "icon" : "star",
+      "name" : "Mulan",
+      "price" : 0
+    },
+    {
+      "characters" : [
+
+      ],
+      "description" : "Once Upon A Time is a universe in Disney Dreamlight Valley based on the television show Once Upon a Time (2011). The show is set in the fictional seaside town of Storybrooke, where fairy-tale characters were transported by an Evil Queen and lost their memories.",
+      "icon" : "star",
+      "name" : "Once Upon A Time",
+      "price" : 0
+    },
+    {
+      "characters" : [
+        "Cruella"
+      ],
+      "description" : "One Hundred and One Dalmatians is a Universe in Disney Dreamlight Valley based on the Disney animated film One Hundred and One Dalmatians (1961).",
+      "icon" : "star",
+      "name" : "One Hundred and One Dalmatians",
+      "price" : 0
+    },
+    {
+      "characters" : [
+        "Oswald"
+      ],
+      "description" : "Oswald the Lucky Rabbit is a universe in Disney Dreamlight Valley based on the Disney animated short films starring the character Oswald the Lucky Rabbit.\r\nOswald the Lucky Rabbit is a character from the Disney franchise, known for his mischievous personality and adventures. He is often seen as a precursor to Mickey Mouse.",
+      "icon" : "star",
+      "name" : "Oswald the Lucky Rabbit",
+      "price" : 0
+    },
+    {
+      "characters" : [
+
+      ],
+      "description" : "Other is a universe for items that are not associated with another Disney or Pixar property.",
+      "icon" : "star",
+      "name" : "Other",
+      "price" : 0
+    },
+    {
+      "characters" : [
+        "Peter Pan",
+        "Tinker Bell"
+      ],
+      "description" : "Peter Pan is a universe in Disney Dreamlight Valley based on the Disney animated film Peter Pan (1953).\r\nThe film tells the story of the adventurous Peter Pan who whisks Wendy, John, and Michael Darling away to the faraway world of Neverland, where they encounter mermaids, pirates, and the villainous Captain Hook.",
+      "icon" : "star",
+      "name" : "Peter Pan",
+      "price" : 0
+    },
+    {
+      "characters" : [
+
+      ],
+      "description" : "Pirates of the Caribbean is a universe in Disney Dreamlight Valley based on the Pirates of the Caribbean franchise, which originated with the Disneyland theme park ride of the same name that opened in 1967.\r\nThe theme park ride has been adapted into films and books that primarily follow the adventures of pirate Captain Jack Sparrow, including the Pirates of the Caribbean film series.",
+      "icon" : "star",
+      "name" : "Pirates of the Caribbean",
+      "price" : 0
+    },
+    {
+      "characters" : [
+        "Pocahontas"
+      ],
+      "description" : "Pocahontas is a universe in Disney Dreamlight Valley based on the Disney animated film Pocahontas (1995).\r\nThe film romanticizes Pocahontas' encounter with John Smith and her legendary saving of his life.",
+      "icon" : "star",
+      "name" : "Pocahontas",
+      "price" : 0
+    },
+    {
+      "characters" : [
+        "Remy"
+      ],
+      "description" : "Ratatouille is a universe in Disney Dreamlight Valley based on the Pixar animated film Ratatouille (2007).\r\nThe film stars Remy, a rat with a passion for cooking, and follows his journey to become a chef in Paris.",
+      "icon" : "star",
+      "name" : "Ratatouille",
+      "price" : 0
+    },
+    {
+      "characters" : [
+
+      ],
+      "description" : "Raya And The Last Dragon is a Universe in Disney Dreamlight Valley based on the Disney animated film Raya and the Last Dragon (2021).\r\nThe film features a realm known as Kumandra, a re-imagined Earth inhabited by an ancient civilization, where a warrior named Raya is determined to find Sisu, the last dragon.",
+      "icon" : "star",
+      "name" : "Raya And The Last Dragon",
+      "price" : 0
+    },
+    {
+      "characters" : [
+
+      ],
+      "description" : "Robin Hood is a universe in Disney Dreamlight Valley based on the Disney animated film Robin Hood (1973).",
+      "icon" : "star",
+      "name" : "Robin Hood",
+      "price" : 0
+    },
+    {
+      "characters" : [
+        "Maleficent",
+        "Aurora"
+      ],
+      "description" : "Sleeping Beauty is a universe in Disney Dreamlight Valley based on the Disney animated film Sleeping Beauty (1959), which is based on the fairy tale by Charles Perrault.\r\nThe film stars princess Aurora, who is cursed by Maleficent to die from a prick with the spindle of a spinning wheel, but is saved by the three good fairies, who alter the curse so that she instead fall into a deep sleep to be awakened by true love's kiss.",
+      "icon" : "star",
+      "name" : "Sleeping Beauty",
+      "price" : 0
+    },
+    {
+      "characters" : [
+
+      ],
+      "description" : "Sleepy Hollow is a Universe in Disney Dreamlight Valley based on the Disney animated film The Adventures of Ichabod and Mr. Toad (1949).",
+      "icon" : "star",
+      "name" : "Sleepy Hollow",
+      "price" : 0
+    },
+    {
+      "characters" : [
+        "Snow White"
+      ],
+      "description" : "Snow White is a universe in Disney Dreamlight Valley based on the Disney animated film Snow White and the Seven Dwarfs (1937).\r\nThe film stars Snow White, whom an Evil Queen attempts to have her murdered in jealousy of her beauty. She escapes and is given shelter by seven Dwarfs in their cottage in the forest.",
+      "icon" : "star",
+      "name" : "Snow White",
+      "price" : 0
+    },
+    {
+      "characters" : [
+
+      ],
+      "description" : "Star Wars is a Universe in Disney Dreamlight Valley based on the film franchise Star Wars.\r\nThe films tell the story of a long galactic war between the heroic Jedi and the tyrannical Sith.",
+      "icon" : "star",
+      "name" : "Star Wars",
+      "price" : 0
+    },
+    {
+      "characters" : [
+        "Mother Gothel",
+        "Rapunzel",
+        "Flynn Rider",
+        "Flynn"
+      ],
+      "description" : "Tangled is a universe in Disney Dreamlight Valley based on the Disney animated film Tangled (2010), which is based on the fairy tale Rapunzel by the Brothers Grimm.\r\nThe film stars Rapunzel, a lost young princess with magical long blonde hair who was stolen from her parents by the vain Mother Gothel and yearns to leave her secluded tower. She accepts the aid of thief Flynn Rider to take her out into the world which she has never seen.",
+      "icon" : "star",
+      "name" : "Tangled",
+      "price" : 0
+    },
+    {
+      "characters" : [
+
+      ],
+      "description" : "The Aristocats is a universe in Disney Dreamlight Valley based on the Disney animated film The Aristocats (1970).",
+      "icon" : "star",
+      "name" : "The Aristocats",
+      "price" : 0
+    },
+    {
+      "characters" : [
+
+      ],
+      "description" : "The Black Cauldron is a Universe in Disney Dreamlight Valley based on the Disney animated film The Black Cauldron (1985).",
+      "icon" : "star",
+      "name" : "The Black Cauldron",
+      "price" : 0
+    },
+    {
+      "characters" : [
+
+      ],
+      "description" : "The Emperor's New Groove is a universe in Disney Dreamlight Valley based on the Disney animated film The Emperor's New Groove (2000).\r\nIn the film, young, self-centered emperor Kuzco is accidentally transformed into a llama by his ex-advisor Yzma and her henchman Kronk. To become human again, he must rely on Pacha, a village leader to help him return to the palace.",
+      "icon" : "star",
+      "name" : "The Emperor's New Groove",
+      "price" : 0
+    },
+    {
+      "characters" : [
+
+      ],
+      "description" : "The Great Mouse Detective is a universe in Disney Dreamlight Valley based on the Disney animated film The Great Mouse Detective (1986).",
+      "icon" : "star",
+      "name" : "The Great Mouse Detective",
+      "price" : 0
+    },
+    {
+      "characters" : [
+
+      ],
+      "description" : "The Incredibles is a universe in Disney Dreamlight Valley based on the Pixar animated film The Incredibles (2004), and its sequel film Incredibles 2 (2018).\r\nThe films feature a family of undercover superheroes trying to lead a quiet suburban life who are forced into action to save the world.",
+      "icon" : "star",
+      "name" : "The Incredibles",
+      "price" : 0
+    },
+    {
+      "characters" : [
+        "Simba",
+        "Scar",
+        "Nala",
+        "Timon",
+        "Pumbaa"
+      ],
+      "description" : "The Lion King is a universe in Disney Dreamlight Valley based on the Disney animated film The Lion King (1994).\r\nThe film features lion prince Simba, who is targeted by his bitter uncle, Scar, who wants to ascend the throne himself. When Scar falsely accuses Simba of killing his father Mufasa, Simba flees the Pride Lands and meets Timon and Pumbaa. After reuniting with childhood friend Nala and meeting the wise Rafiki, Simba returns to the Pride Lands and confronts Scar.",
+      "icon" : "star",
+      "name" : "The Lion King",
+      "price" : 0
+    },
+    {
+      "characters" : [
+        "Ariel",
+        "Ursula",
+        "Prince Eric"
+      ],
+      "description" : "The Little Mermaid is a universe in Disney Dreamlight Valley based on the Disney animated film The Little Mermaid (1989).\r\nIt stars Ariel, a mermaid who longs to walk on land. She strikes a deal with Ursula to become human in order to win the love of Prince Eric.",
+      "icon" : "star",
+      "name" : "The Little Mermaid",
+      "price" : 0
+    },
+    {
+      "characters" : [
+        "Tiana"
+      ],
+      "description" : "The Princess and the Frog is a universe in Disney Dreamlight Valley based on the Disney animated film The Princess and the Frog (2009).\r\nThe film stars Tiana, a waitress desperate to fulfill her dreams as a restaurant owner, set on a journey to turn a frog prince back into a human being, but she has to face the same problem after she kisses him.",
+      "icon" : "star",
+      "name" : "The Princess and the Frog",
+      "price" : 0
+    },
+    {
+      "characters" : [
+        "Merlin"
+      ],
+      "description" : "The Sword in the Stone is a universe in Disney Dreamlight Valley based on the Disney animated film The Sword in the Stone (1963).\r\nThe film is a retelling of the story of King Arthur, featuring a young Arthur as he is taught the art of kingship with the help of the wizard Merlin and his owl Archimedes.\r\nThe film was the last animated Disney film released during Walt Disney's lifetime.",
+      "icon" : "star",
+      "name" : "The Sword in the Stone",
+      "price" : 0
+    },
+    {
+      "characters" : [
+        "Jack Skellington",
+        "Sally",
+        "Oogie Boogie"
+      ],
+      "description" : "Tim Burton's The Nightmare Before Christmas is a universe in Disney Dreamlight Valley based on the stop-motion film The Nightmare Before Christmas (1993).\r\nThe film tells the story of Jack Skellington, the Pumpkin King of Halloween Town, who stumbles upon Christmas Town and schemes to take over the holiday. After his takeover ends in disaster, Jack rescues Santa Claus from the villainous Oogie Boogie.",
+      "icon" : "star",
+      "name" : "Tim Burton's The Nightmare Before Christmas",
+      "price" : 0
+    },
+    {
+      "characters" : [
+        "Buzz Lightyear",
+        "Woody"
+      ],
+      "description" : "Toy Story is a universe in Disney Dreamlight Valley based on the Toy Story franchise, which includes the Pixar animated films Toy Story (1995), Toy Story 2 (1999), Toy Story 3 (2010), Toy Story 4 (2019), and the upcoming Toy Story 5 (2026).\r\nThe films involve the adventures of a group of toys, specifically that of a cowboy sheriff toy named Woody and a space ranger toy named Buzz Lightyear, who come to life when they are not in the sight of humans.",
+      "icon" : "star",
+      "name" : "Toy Story",
+      "price" : 0
+    },
+    {
+      "characters" : [
+
+      ],
+      "description" : "Tron is a universe in Disney Dreamlight Valley based on the Disney film Tron (1982).\r\nThe film is about Kevin Flynn, a computer programmer and video game developer who is transported inside the software world of a mainframe computer where he interacts with programs in his attempt to escape.",
+      "icon" : "star",
+      "name" : "Tron",
+      "price" : 0
+    },
+    {
+      "characters" : [
+
+      ],
+      "description" : "Turning Red is a universe in Disney Dreamlight Valley based on the Pixar animated film Turning Red (2022).\r\nThe film stars a thirteen-year-old girl named Mei Lee, who is torn between staying her mother's dutiful daughter and the changes of adolescence. If those challenges were not enough, whenever she gets overly excited she transforms into a giant red panda.",
+      "icon" : "star",
+      "name" : "Turning Red",
+      "price" : 0
+    },
+    {
+      "characters" : [
+
+      ],
+      "description" : "Up is a universe in Disney Dreamlight Valley based on the Pixar animated film Up (2009).\r\nThe film stars 78-year-old Carl Fredricksen, who travels to Paradise Falls in his house equipped with balloons, inadvertently taking a young stowaway, a Wilderness Explorer boy named Russell. Along their journey, they encounter a giant bird that Russell names Kevin and a \"talking\", friendly dog named Dug.",
+      "icon" : "star",
+      "name" : "Up",
+      "price" : 0
+    },
+    {
+      "characters" : [
+        "WALL-E",
+        "EVE"
+      ],
+      "description" : "WALL-E is a character from the Disney-Pixar film WALL-E (2008). He is unlocked after opening the WALL-E Realm and completing the quest The Shy Little Robot.",
+      "icon" : "star",
+      "name" : "WALL-E",
+      "price" : 0
+    },
+    {
+      "characters" : [
+        "Eeyore",
+        "Piglet",
+        "Tigger",
+        "Winnie the Pooh"
+      ],
+      "description" : "Winnie the Pooh (Universe) is a Universe in Disney Dreamlight Valley based on the animated Winnie the Pooh shorts and films, which in turn, are based on the books by A.A. Milne.",
+      "icon" : "star",
+      "name" : "Winnie the Pooh",
+      "price" : 0
+    },
+    {
+      "characters" : [
+        "Vanellope",
+        "Ralph"
+      ],
+      "description" : "Wreck-It Ralph is a universe in Disney Dreamlight Valley based on the Disney animated film Wreck-It Ralph (2012) and its sequel Ralph Breaks the Internet (2018).\r\nThe films star Ralph, the eponymous arcade game villain who rebels against his \"bad-guy\" role and dreams of becoming a hero. After obtaining a medal from Hero's Duty, he ends up in the racing game Sugar Rush and meets Vanellope, and they become best friends.",
+      "icon" : "star",
+      "name" : "Wreck-It Ralph",
+      "price" : 0
+    },
+    {
+      "characters" : [
+
+      ],
+      "description" : "Zootopia is a universe in Disney Dreamlight Valley based on the Disney animated film Zootopia (2016).\n\rThe film follows rookie police officer rabbit Judy Hopps teaming up with con artist fox Nick Wilde to uncover a conspiracy involving the disappearance of predators.",
+      "icon" : "star",
+      "name" : "Zootopia",
+      "price" : 0
+    }
+  ],
+  "version" : "20261206.1923"
 }

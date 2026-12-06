@@ -3,7 +3,9 @@ import Foundation
 /// Combines the published source collections into compact and human-readable JSON files.
 enum DataMerger {
     /// Collections included in the published data bundle, in output order.
-    static let directories = ["characters", "quests", "resources", "biomes", "realms", "redeemables"]
+    static let directories = [
+        "characters", "quests", "resources", "biomes", "realms", "poi", "universes", "redeemables"
+    ]
 
     /// Loads, validates, and writes the combined data files from the current working directory.
     static func run() throws {
